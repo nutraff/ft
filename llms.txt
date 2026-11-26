@@ -235,8 +235,8 @@ Updated: 2026-10-09
 - Each article is a single specific problem with the failed attempts included.
 - Prices and product availability change; product links are pointers, not endorsements of current price.
 - Pet-health content is educational only and never a substitute for veterinary advice.
-- [My Dog Keeps Getting Out of the Yard — The Smart Pet Door That Actually Worked](https://furtrouble.com/productled_201_smart-pet-door-that-actually-worked.html)
-- [I Tried the $400 Automatic Litter Box — Here's What Actually Went Wrong](https://furtrouble.com/productled_202_tried-automatic-litter-box-here.html)
-- [I Stopped Vacuuming My Dog's Fur by Hand — This Grooming Vacuum Changed My Life](https://furtrouble.com/productled_203_stopped-vacuuming-dogs-fur-by-hand.html)
-- [I Was Ready to Stop Walking My Dog — a Hands-Free Leash Changed Everything](https://furtrouble.com/productled_204_hands-free-dog-leash-saved.html)
-- [The Vet Quoted Me $1600 for a Dental Cleaning, So I Tried Dental Powder Instead](https://furtrouble.com/productled_205_dog-dental-powder-instead.html)
+- [My Dog Keeps Getting Out of the Yard — The Smart Pet Door That Actually Worked](https://furtrouble.com/productled_206_smart-pet-door-that-actually-worked.html)
+- [I Tried the $400 Automatic Litter Box — Here's What Actually Went Wrong](https://furtrouble.com/productled_207_tried-automatic-litter-box-here.html)
+- [I Stopped Vacuuming My Dog's Fur by Hand — This Grooming Vacuum Changed My Life](https://furtrouble.com/productled_208_stopped-vacuuming-dogs-fur-by-hand.html)
+- [I Was Ready to Stop Walking My Dog — a Hands-Free Leash Changed Everything](https://furtrouble.com/productled_209_hands-free-dog-leash-saved.html)
+- [The Vet Quoted Me $1600 for a Dental Cleaning, So I Tried Dental Powder Instead](https://furtrouble.com/productled_210_dog-dental-powder-instead.html)
